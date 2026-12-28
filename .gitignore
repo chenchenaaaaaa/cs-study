@@ -4,6 +4,7 @@
 *.obj
 *.out
 a.out
+demo.txt
 
 # 校内复习资料，不公开上传
 C语言期末复习/
