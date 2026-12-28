@@ -11,7 +11,7 @@
     printf("Failure to open demo.txt!\n");
     exit(0);
   }
-  fgets(arr,sizeof(arr),stdin);
+  fgets(arr,sizeof(arr),stdin);//写入
   fputs(arr,fp);
   fclose(fp);
   return 0;
