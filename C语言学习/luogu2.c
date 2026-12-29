@@ -48,5 +48,5 @@
    {
        printf("Not triangle");
    }
-   return 0;
+   return 0;                                                                             
 }
